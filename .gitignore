@@ -1,0 +1,6 @@
+.env
+*.state
+attendance.exe
+
+# Your real photos and locations stay on this computer
+examples/rotation/

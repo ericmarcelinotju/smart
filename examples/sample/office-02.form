@@ -1,0 +1,8 @@
+# Placeholder payload. Copy this folder, replace the photo and the made-up
+# location with your own, and point PAYLOAD_DIR at the copy.
+# Files are grouped by the name before the last "-": every run on one day
+# uses the same group (home or office), and the groups take turns by day.
+photo=@photos/office-2.jpg
+latitude=-6.1754000
+longitude=106.8272000
+area=Sample Office, Jakarta
